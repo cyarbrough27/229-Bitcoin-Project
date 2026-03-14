@@ -1,0 +1,80 @@
+{
+    "sentiment_only": {
+        "best_params": {
+            "seq_len": 56,
+            "learning_rate": 0.0004632730562128884,
+            "dropout": 0.2824837790681073,
+            "num_layers": 5,
+            "channels": 192,
+            "kernel_size": 6,
+            "best_epoch": 10
+        },
+        "test_precision": 0.3409090909090909,
+        "test_recall": 0.40540540540540543,
+        "test_accuracy": 0.6709677419354839,
+        "overreaction_prediction_rate": 28.387096774193548,
+        "test_f1_score": 0.37037037037037035,
+        "confusion_matrix": [
+            [
+                178,
+                58
+            ],
+            [
+                44,
+                30
+            ]
+        ]
+    },
+    "onchain_only": {
+        "best_params": {
+            "seq_len": 26,
+            "learning_rate": 0.0011276369653588374,
+            "dropout": 0.23774923303499676,
+            "num_layers": 3,
+            "channels": 128,
+            "kernel_size": 2,
+            "best_epoch": 24
+        },
+        "test_precision": 0.18181818181818182,
+        "test_recall": 0.21621621621621623,
+        "test_accuracy": 0.6176470588235294,
+        "overreaction_prediction_rate": 25.882352941176475,
+        "test_f1_score": 0.19753086419753085,
+        "confusion_matrix": [
+            [
+                194,
+                72
+            ],
+            [
+                58,
+                16
+            ]
+        ]
+    },
+    "multimodal": {
+        "best_params": {
+            "seq_len": 46,
+            "learning_rate": 0.000663989678638219,
+            "dropout": 0.27073100791011195,
+            "num_layers": 5,
+            "channels": 176,
+            "kernel_size": 1,
+            "best_epoch": 4
+        },
+        "test_precision": 0.21568627450980393,
+        "test_recall": 0.44594594594594594,
+        "test_accuracy": 0.496875,
+        "overreaction_prediction_rate": 47.8125,
+        "test_f1_score": 0.2907488986784141,
+        "confusion_matrix": [
+            [
+                126,
+                120
+            ],
+            [
+                41,
+                33
+            ]
+        ]
+    }
+}
